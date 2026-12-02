@@ -42,6 +42,7 @@ class HATE:
 <!-- PROJECTS:START -->
 | Project | What it does | ⭐ |
 |---|---|---|
+| 🚀 [**Lms Agent Sync**](https://github.com/HateSage/lms-agent-sync) | Communication between ChatGPT and coding agent | 0 |
 | 🚀 [**Sms Scam Shield**](https://github.com/HateSage/sms-scam-shield) | An AI-powered API that detects scam and fraud SMS messages and explains exactly why they're risky. | 0 |
 | 🚀 [**Trivia Game**](https://github.com/HateSage/Trivia-game) | A simple terminal-based trivia game built with Python. The game presents multiple-choice questions, accepts answers from the user, checks the answers, keeps track of the score, and displays the final result | 0 |
 | 🚀 [**Expense Tracker**](https://github.com/HateSage/Expense-Tracker) | A simple command-line expense tracker built with Python that allows users to add, view, analyze, delete, and save expenses using JSON file storage. | 0 |
