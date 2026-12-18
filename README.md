@@ -37,6 +37,19 @@ ML API that detects scam and fraud SMS messages and explains exactly why each me
 ![Projects](https://www.gitskins.com/api/section/projects?username=HateSage&theme=github-dark)
 ![Contribution heatmap](https://www.gitskins.com/api/section/heatmap?username=HateSage&theme=github-dark)
 
+## Recently Updated
+
+<!-- PROJECTS:START -->
+| Project | What it does | Language | ⭐ | Last push |
+|---|---|---|---|---|
+| 🚀 [**Maishago**](https://github.com/HateSage/maishago) | — | — | 0 | 2026-12-18 |
+| 🚀 [**Loansense**](https://github.com/HateSage/loansense) | Borrower-side agent for Nigerian loan apps: true-cost analysis, trap flags in English and… | JavaScript | 0 | 2026-12-17 |
+| 🚀 [**Company Policy Assistant**](https://github.com/HateSage/company-policy-assistant) | Company policy Q&A assistant using RAG, FastAPI and Gemini | Python | 0 | 2026-12-10 |
+| 🚀 [**Sms Scam Shield**](https://github.com/HateSage/sms-scam-shield) | An AI-powered API that detects scam and fraud SMS messages and explains exactly why they'… | JavaScript | 0 | 2026-12-03 |
+<!-- PROJECTS:END -->
+
+<sub>Auto-updated hourly from my public repositories — every push shows up here on its own.</sub>
+
 ---
 
 **Open to AI engineering and backend roles, internships, and collaborations.**
