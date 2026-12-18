@@ -1,12 +1,24 @@
-name: Update latest projects
+name: Update profile README
 
+# GitHub cannot trigger this workflow from pushes to other repositories,
+# so it runs hourly: any push to a public repo appears on the profile
+# within the hour. repository_dispatch lets another repo ping it instantly
+# later if a token is ever added there.
 on:
   schedule:
-    - cron: "0 12 * * *"   # every day at 13:00 WAT
+    - cron: "17 * * * *" # hourly
   workflow_dispatch:
+  repository_dispatch:
+    types: [profile-update]
+  push:
+    branches: [main]
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -16,7 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Rebuild projects table
+      - name: Rebuild recently-updated table
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_projects.py
@@ -25,4 +37,4 @@ jobs:
           git config user.name "HATE bot"
           git config user.email "actions@github.com"
           git add README.md
-          git diff --cached --quiet || (git commit -m "chore: update latest projects" && git push)
+          git diff --cached --quiet || (git commit -m "chore: update recently updated projects" && git push)
