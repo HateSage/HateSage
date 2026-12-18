@@ -1,28 +1,43 @@
-# Hi, I'm Abdullahi
+![Abdullahi Muhammed](https://www.gitskins.com/api/section/hero?username=HateSage&theme=github-dark&style=aura)
 
-**Aspiring AI & Software Engineer**
+## Abdullahi Muhammed — AI Engineer · Backend Developer
 
-I'm learning software engineering, machine learning and backend development through personal projects and AI-assisted experimentation. I am at the beginning of my career and have no professional hands-on experience yet.
+I build production-minded AI systems and backend services: LLM agents, RAG pipelines, and APIs that solve real problems for real users. My focus is shipping — tight architecture, clean interfaces, systems that hold up outside the demo.
 
-## Currently learning
+Currently building AI products for the Nigerian market: a WhatsApp sales agent that negotiates in five languages, and a borrower-side agent that exposes predatory loan-app pricing.
 
-Python · Go · Machine Learning · REST APIs · Git
+![Stats](https://www.gitskins.com/api/section/stats?username=HateSage&theme=github-dark)
 
-## Featured projects
+## Tech Stack
 
-| Project | Focus |
-| --- | --- |
-| [SMS Scam Shield](https://github.com/HateSage/sms-scam-shield) | SMS scam classification |
-| [Banking System](https://github.com/HateSage/banking_system) | Banking simulation |
-| [Expense Tracker](https://github.com/HateSage/Expense-Tracker) | Python CLI and JSON storage |
-| [Weather CLI](https://github.com/HateSage/Weather-cli-app) | HTTP requests and API integration |
-| [Go Reloaded](https://github.com/HateSage/Go-reloaded) | Go programming practice |
+![Tech stack](https://skillicons.dev/icons?i=py,js,ts,go,fastapi,react,nextjs,postgres,redis,docker,git,linux&perline=12)
 
-## Goals
+**Languages** — Python · JavaScript · TypeScript · Go · SQL
+**Backend** — FastAPI · REST APIs · PostgreSQL · Redis · Docker
+**AI / ML** — LLM Agents · RAG · Embeddings · scikit-learn · Pandas · Gemini API
+**Frontend** — React · Next.js
+**Tooling** — Git · Linux · WSL · CI/CD
 
-- Strengthen programming fundamentals.
-- Understand machine learning and backend systems.
-- Gain experience through internships, mentorship and collaboration.
+![Stack](https://www.gitskins.com/api/section/stack?username=HateSage&theme=github-dark)
+
+## Featured Work
+
+### [MaiShago](https://github.com/HateSage/maishago)
+WhatsApp AI sales agent for Nigerian online sellers. Negotiates with buyers in Pidgin, Hausa, Yoruba, Igbo and English — hard floor price enforced in code, never in the prompt — and verifies payment before goods are released, with virtual-account confirmation and fake-alert detection.
+
+### [LoanSense](https://github.com/HateSage/loansense)
+Borrower-side agent for Nigerian loan apps. Parses any loan offer, computes the true cost and effective APR, flags predatory traps in English and Pidgin, and generates an avalanche-vs-snowball payoff plan with a debt-free date.
+
+### [Company Policy Assistant](https://github.com/HateSage/company-policy-assistant)
+RAG-powered policy Q&A system — FastAPI backend, Gemini generation, grounded answers retrieved from company documents instead of hallucinated ones.
+
+### [SMS Scam Shield](https://github.com/HateSage/sms-scam-shield)
+ML API that detects scam and fraud SMS messages and explains exactly why each message is risky. Recall-focused classification: catching the scam matters more than flagging the occasional clean text.
+
+![Projects](https://www.gitskins.com/api/section/projects?username=HateSage&theme=github-dark)
+![Contribution heatmap](https://www.gitskins.com/api/section/heatmap?username=HateSage&theme=github-dark)
 
 ---
-*Learning, building and improving one project at a time.*
+
+**Open to AI engineering and backend roles, internships, and collaborations.**
+Based in Nigeria · Building in public, shipping weekly.
