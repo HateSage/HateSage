@@ -42,11 +42,12 @@ ML API that detects scam and fraud SMS messages and explains exactly why each me
 <!-- PROJECTS:START -->
 | Project | What it does | Language | ⭐ | Last push |
 |---|---|---|---|---|
-| 🚀 [**Naijahindsight**](https://github.com/HateSage/naijahindsight) | On-call agent for Nigerian data platforms — walks lineage, ranks blast radius, remembers… | — | 0 | 2026-12-19 |
-| 🚀 [**Maishago**](https://github.com/HateSage/maishago) | — | Python | 0 | 2026-12-19 |
-| 🚀 [**Sms Scam Shield**](https://github.com/HateSage/sms-scam-shield) | An AI-powered API that detects scam and fraud SMS messages and explains exactly why they'… | JavaScript | 0 | 2026-12-18 |
-| 🚀 [**Company Policy Assistant**](https://github.com/HateSage/company-policy-assistant) | Company policy Q&A assistant using RAG, FastAPI and Gemini | Python | 0 | 2026-12-18 |
-| 🚀 [**Loansense**](https://github.com/HateSage/loansense) | Borrower-side agent for Nigerian loan apps: true-cost analysis, trap flags in English and… | JavaScript | 0 | 2026-12-18 |
+| 🚀 [**Noleak**](https://github.com/HateSage/noleak) | Guardrail for AI agents: prompt-injection scanning and BVN/NIN/secret redaction before te… | Python | 0 | 2026-12-19 |
+| 🚀 [**Elcaro Security**](https://github.com/HateSage/elcaro-security) | Prompt-injection scanning, secret redaction and policy enforcement for AI agents | — | 0 | 2026-12-19 |
+| 🚀 [**Controlanything Ng**](https://github.com/HateSage/controlanything-ng) | Gesture and Pidgin voice control for simulated devices with safety confirmation | Python | 0 | 2026-12-19 |
+| 🚀 [**Oqed Ng**](https://github.com/HateSage/oqed-ng) | C hot-loop optimisation suggestions validated by equivalence checking | — | 0 | 2026-12-19 |
+| 🚀 [**Tessa Analytics**](https://github.com/HateSage/tessa-analytics) | Scan segmentation, anatomical landmarks and traceable measurements on synthetic imaging d… | — | 0 | 2026-12-19 |
+| 🚀 [**Horizon Ai**](https://github.com/HateSage/horizon-ai) | Loan application packages, document checklists and readiness scoring for Nigerian MSMEs | — | 0 | 2026-12-19 |
 <!-- PROJECTS:END -->
 
 <sub>Auto-updated hourly from my public repositories — every push shows up here on its own.</sub>
