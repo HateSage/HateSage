@@ -42,6 +42,7 @@ ML API that detects scam and fraud SMS messages and explains exactly why each me
 <!-- PROJECTS:START -->
 | Project | What it does | Language | ⭐ | Last push |
 |---|---|---|---|---|
+| 🚀 [**Naijahindsight**](https://github.com/HateSage/naijahindsight) | On-call agent for Nigerian data platforms — walks lineage, ranks blast radius, remembers… | — | 0 | 2026-12-19 |
 | 🚀 [**Maishago**](https://github.com/HateSage/maishago) | — | Python | 0 | 2026-12-19 |
 | 🚀 [**Sms Scam Shield**](https://github.com/HateSage/sms-scam-shield) | An AI-powered API that detects scam and fraud SMS messages and explains exactly why they'… | JavaScript | 0 | 2026-12-18 |
 | 🚀 [**Company Policy Assistant**](https://github.com/HateSage/company-policy-assistant) | Company policy Q&A assistant using RAG, FastAPI and Gemini | Python | 0 | 2026-12-18 |
